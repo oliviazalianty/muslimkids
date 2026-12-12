@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@500;600;700;800&display=swap');
+:root{--ink:#493b61;--muted:#82778f;--pink:#f5b8d8;--pink2:#fff0f7;--purple:#c9b9f5;--mint:#c7eee0;--sky:#d7edff;--white:#fff;--shadow:0 16px 45px #76628c18}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#fff8fc,#f8f5ff 55%,#f1fbff);color:var(--ink);font-family:Nunito,sans-serif;min-height:100vh;overflow-x:hidden}a{text-decoration:none;color:inherit}.top{max-width:1120px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand,.logo{font:800 24px 'Baloo 2';color:#9b6caa;letter-spacing:.4px}.top nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:800;font-size:14px}.top nav a:hover{color:#d17db0}main{max-width:1120px;margin:22px auto 70px;padding:0 24px}footer{text-align:center;color:#998da5;padding:28px;font-size:13px}footer span{display:block}.hero{border-radius:34px;padding:54px;display:grid;grid-template-columns:1.1fr .9fr;gap:20px;background:linear-gradient(115deg,#ffe5f2,#eee7ff 60%,#e2f5ff);box-shadow:var(--shadow);overflow:hidden;position:relative}.hero h1,.page-title h1{font:800 clamp(34px,5vw,54px)/1.1 'Baloo 2';margin:8px 0 14px}.hero h1 em,.page-title em,.story-cover em{color:#b276b5;font-style:normal}.hero p{max-width:510px;line-height:1.8;color:#716680}.eyebrow{font-size:11px;font-weight:900;letter-spacing:2px;color:#b276b5}.primary,.secondary{border:0;border-radius:15px;padding:13px 20px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font:800 14px Nunito;cursor:pointer;transition:.25s}.primary{background:linear-gradient(110deg,#e99bc6,#b6a1ed);color:white;box-shadow:0 9px 20px #c18acb35}.secondary{background:#f5edff;color:#8567a5}.primary:hover,.secondary:hover,.menu-card:hover,.prophet-card:hover{transform:translateY(-5px);filter:saturate(1.08)}.hero-art{min-height:240px;position:relative;display:grid;place-items:center}.moon{font-size:100px;color:#e5a8cb;position:absolute;top:0;right:45px;animation:float 4s ease-in-out infinite}.mosque{font-size:120px;filter:drop-shadow(0 12px 10px #9d7eb733);animation:float 5s ease-in-out infinite}.cloud-art{position:absolute;bottom:0;font-size:42px;animation:drift 9s linear infinite}.star-art{position:absolute;top:35px;left:20px;color:#c49bdc;font-size:30px;animation:twinkle 2s infinite alternate}.section-head{display:flex;align-items:end;justify-content:space-between;margin:48px 0 20px}.section-head h2{font:800 29px 'Baloo 2';margin:0}.pill{display:inline-block;background:#fff;border-radius:30px;padding:8px 13px;color:#a477b0;font-size:12px;font-weight:800}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.menu-card,.prophet-card,.dua-card{border:1px solid #fff;background:#ffffffd9;border-radius:24px;padding:24px;box-shadow:var(--shadow);transition:.25s}.menu-card>span{font-size:38px}.menu-card h3,.prophet-card h3,.dua-card h3{font:800 20px 'Baloo 2';margin:12px 0 6px}.menu-card p,.prophet-card p,.dua-card p{font-size:13px;line-height:1.65;color:var(--muted)}.menu-card b,.prophet-card b{font-size:12px;color:#a36fae}.pink{background:#fff0f7}.lilac{background:#f3efff}.mint{background:#edfbf5}.sky{background:#eef8ff}.page-title{text-align:center;margin:42px 0 32px}.page-title p:last-child{color:var(--muted)}.prophet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.prophet-card{position:relative;min-height:210px}.number{position:absolute;right:20px;top:16px;color:#d4c6e7;font-weight:900}.book-icon{font-size:30px}.prophet-card p{min-height:42px}.dua-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.arabic{font-size:28px;line-height:1.9;text-align:center;color:#73558e;margin:18px 0}.translit{font-weight:800;color:#a06ca9!important}.story-card{max-width:820px;margin:auto;background:#fff;border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}.story-cover{background:linear-gradient(130deg,#ffe6f2,#eae3ff,#e2f4ff);padding:45px;text-align:center}.story-cover>div{font-size:55px;margin:15px}.story-cover h1{font:800 38px 'Baloo 2';margin:8px}.story-cover small,.story-cover span{font-size:11px;letter-spacing:1px;color:#897a9a}.story-body{padding:38px}.story-body h2{font:800 23px 'Baloo 2'}.story-body p{line-height:1.9;color:#6e647d}.lesson{background:#f1fbf6;border-radius:18px;padding:18px;line-height:1.7;color:#547b69}.source-note{font-size:12px!important;color:#92889c!important;background:#faf8fc;padding:14px;border-radius:12px;margin-top:24px}.story-nav{display:flex;justify-content:space-between;gap:10px;margin-top:26px}.back{display:inline-block;margin:0 0 20px;color:#a274ad;font-weight:800}.quiz-card{max-width:600px;margin:auto;text-align:center;background:white;padding:38px;border-radius:28px;box-shadow:var(--shadow)}.quiz-emoji{font-size:55px}.answers{display:grid;gap:10px;margin:24px 0}.answers button{padding:15px;border:2px solid #eee5f7;border-radius:14px;background:#fff;color:var(--ink);font:800 15px Nunito;cursor:pointer}.answers button:hover{background:#f8efff}.score{color:#a77bb1}.login-page{display:grid;place-items:center;min-height:100vh;padding:25px;background:radial-gradient(circle at 20% 20%,#fff 0 5%,transparent 30%),linear-gradient(135deg,#ffe5f2,#eae4ff 58%,#def4ff)}.login-card{width:min(100%,470px);background:#ffffffed;padding:42px;border-radius:34px;text-align:center;box-shadow:0 25px 80px #806b9b30;position:relative;z-index:2;animation:rise .8s both}.mascot{font-size:48px;animation:float 4s infinite}.logo{font-size:30px;margin-top:10px}.login-card h1{font:800 35px/1.12 'Baloo 2';margin:15px 0 8px}.login-card h1 em{font-style:normal;color:#c77eb0}.muted{color:#8a8094;font-size:14px}.login-card form{text-align:left;margin:28px 0 16px}.login-card label{font-size:13px;font-weight:900}.login-card input{width:100%;padding:15px;margin:9px 0 14px;border:2px solid #f0e5f4;border-radius:14px;font:600 14px Nunito;outline:none}.login-card input:focus{border-color:#d99ac9}.full{width:100%}.login-card small{font-size:11px;color:#a39aaa}.login-stars{position:fixed;top:8%;font-size:27px;color:#c99ed7;animation:twinkle 2s infinite alternate}.cloud{position:fixed;background:#ffffff99;width:180px;height:50px;border-radius:50%;filter:blur(1px);bottom:8%;animation:drift 16s linear infinite}.c1{left:-40px}.c2{right:-60px;bottom:18%;animation-delay:-7s}.sparkle{position:fixed;color:#c99ed7;pointer-events:none;animation:twinkle 2s infinite alternate}.s1{top:22%;left:5%}.s2{top:45%;right:6%;animation-delay:.7s}.s3{bottom:12%;left:12%;animation-delay:1.2s}.sr-only{position:absolute;left:-9999px}@keyframes float{50%{transform:translateY(-12px)}}@keyframes drift{from{transform:translateX(-20px)}to{transform:translateX(40px)}}@keyframes twinkle{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.2)}}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}@media(max-width:850px){.menu-grid,.prophet-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:32px;grid-template-columns:1fr}.hero-art{min-height:160px}.top{align-items:flex-start;flex-direction:column}.top nav{gap:12px}.dua-grid{grid-template-columns:1fr}}@media(max-width:520px){main{padding:0 15px}.menu-grid,.prophet-grid{grid-template-columns:1fr 1fr;gap:10px}.menu-card,.prophet-card{padding:16px}.section-head{display:block}.section-head .pill{margin-top:12px}.story-body{padding:23px}.story-cover{padding:28px}.login-card{padding:30px 22px}}
+
+
+/* NAVBAR UPDATE: logo di kiri, menu sejajar di kanan */
+.top{
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:nowrap;
+}
+.brand{flex-shrink:0;white-space:nowrap}
+.top nav{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.top nav a{
+  padding:9px 13px;
+  border-radius:999px;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.top nav a:hover{
+  background:#fff0f7;
+  color:#bd6fa7;
+  transform:translateY(-2px);
+}
+@media(max-width:850px){
+  .top{
+    flex-direction:row;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .top nav{justify-content:flex-end;flex:1}
+}
+@media(max-width:560px){
+  .top{justify-content:center}
+  .brand{width:100%;text-align:center}
+  .top nav{width:100%;justify-content:center;gap:5px}
+  .top nav a{padding:8px 10px;font-size:12px}
+}

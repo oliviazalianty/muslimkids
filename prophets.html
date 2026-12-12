@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Kisah Nabi{% endblock %}{% block content %}
+<div class="page-title"><p class="eyebrow">BUKU CERITA DIGITAL 📖</p><h1>Petualangan <em>25 Nabi</em></h1><p>Kenali kisah dan pelajaran berharga dari para nabi.</p></div><div class="prophet-grid">{% for p in prophets %}<a class="prophet-card" href="{{ url_for('story', index=loop.index0) }}"><span class="number">{{ "%02d"|format(loop.index) }}</span><div class="book-icon">📖</div><h3>Nabi {{ p[0] }}</h3><p>{{ p[2] }}</p><b>Baca kisah →</b></a>{% endfor %}</div>
+{% endblock %}
